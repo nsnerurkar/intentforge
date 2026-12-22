@@ -1,4 +1,4 @@
-# intentforge
+# Intent Forge
 From human intent to qualified software
 
 ## Use
