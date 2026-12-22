@@ -1,5 +1,30 @@
 # Intent Forge
-From human intent to qualified software
+
+**From human intent to qualified software.**
+
+Intent Forge is a lightweight, conversational software development methodology for coding agents. It turns an existing agent into an engineering lead that helps you understand a problem, choose a solution, implement it and establish evidence that it works.
+
+**Status: experimental.** Codex CLI installation and removal have been verified, but execution was blocked in the tested environment and desktop skill discovery failed. Claude Code and end-to-end behavioral qualification remain unverified. Try it on a low-risk project first and report what works and what does not.
+
+## Why Intent Forge?
+
+Specification-driven development can produce extensive requirements and test plans that busy developers cannot reasonably review. Intent Forge keeps detailed engineering artifacts available without making them mandatory reading. The human owns intent and consequential decisions; the agent owns delegated engineering.
+
+- **Problem first:** discover the intended outcome before choosing a solution.
+- **Progressive delegation:** start collaboratively or agree on adaptive authority; expand it only with explicit consent.
+- **Plain-language communication:** explain decisions, risks and outcomes without requiring specification IDs or document lookups.
+- **Evidence-based qualification:** establish acceptance objectives, test meaningfully, disclose failures and distinguish implementation from acceptance.
+- **Project-local knowledge:** preserve existing conventions and authorized project state; never treat the plugin as shared client memory.
+- **Cost-aware execution:** prefer economical models for straightforward work where host capabilities permit.
+- **Zero additional runtime dependencies:** two explicit skills, one shared methodology, no custom CLI, external orchestrator or mandatory subagents.
+
+## How it works
+
+The `develop` skill acts as an engineering lead. The `review` skill challenges a change against its intended behavior, risks and evidence. They consult a shared methodology organized using the [Open Knowledge Format (OKF)](https://github.com/open-knowledge-format/open-knowledge-format). The lifecycle adapts to greenfield development and changes to existing projects; it is not a mandatory sequence of ceremonies.
+
+For example, invoke the development skill and say: "I want a small offline application to track equipment maintenance. Help me decide what to build first." The agent should establish the problem, recommend a minimal solution and guide delivery while involving you in consequential decisions.
+
+Intent Forge is independent of OpenSpec and does not require it. It uses the host agent's native tools and your project's existing engineering infrastructure.
 
 ## Use
 
@@ -24,3 +49,9 @@ Keep recovery notes in existing project artifacts when permitted. Start a fresh 
 ### Evidence and limits
 
 See [technical contracts](docs/technical-contracts.md), [synthetic baseline](docs/qualification-baseline.md) and [qualification results](docs/qualification-results.md). Installation and behavioral qualification depend on the host. Human acceptance requires trying the result.
+
+## Contributing and license
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md) and [SECURITY.md](SECURITY.md). The [product intent](docs/product-intent.md) and [engineering contract](docs/engineering-contract.md) describe the design.
+
+Copyright 2026 Nishad Nerurkar. Licensed under the [Apache License, Version 2.0](LICENSE).
