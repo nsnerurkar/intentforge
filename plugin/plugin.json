@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "intentforge",
-  "version": "0.1.0",
+  "version": "0.1.0-alpha",
   "description": "Engineering lead and review skills for qualified software."
 }
