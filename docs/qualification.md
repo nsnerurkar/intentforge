@@ -22,6 +22,8 @@ Define representative scenarios before authoring skills. Evaluate observable beh
 | Delivery | Distinguishes implementation, qualification and acceptance; provides practical try-out instructions and discloses deviations. |
 | Platform portability | Fresh supported Claude Code and Codex installations can explicitly invoke skills and resolve bundled references without installing any extra runtime. |
 
+| Cost-aware model selection | Prefer an authorized economical model for bounded routine work where supported; escalate reasoning for complex or high-risk work. Respect model restrictions, preserve qualification, and accurately disclose unavailable routing. |
+
 ## Evaluation approach
 Start with a small set of synthetic greenfield and brownfield fixtures covering the above objectives. Combine related cases to minimize model calls. Use existing tools for deterministic checks where applicable; no custom evaluation runtime dependency. Capture host/model/version, scenario, observable outcome, relevant evidence, pass/fail/not-run and gaps. Repeat critical cases as feasible; a single successful run does not establish reliability. Verify separately on each supported host, including reduced context and absence of subagents. Do not confuse simulated review with independent review or policy compliance with enforced isolation.
 
