@@ -32,7 +32,34 @@ IntentForge contains two explicitly invoked skills and a shared, read-only metho
 
 ### Claude Code
 
-For a local trial, start Claude Code with `claude --plugin-dir /absolute/path/to/intentforge/plugin`. Invoke `/intentforge:develop` or `/intentforge:review` and describe the task. The directory is loaded for that session. For persistent installation, use Claude Code's plugin marketplace workflow with a marketplace you administer. Remove the plugin through the host's plugin manager when finished.
+Install from the repository's native Claude Code marketplace (user scope):
+
+```sh
+claude plugin marketplace add nsnerurkar/intentforge
+claude plugin install intentforge@intentforge
+```
+
+To register a local checkout instead, run `claude plugin marketplace add .` from the repository root. Both marketplace registries point to the same `plugin/` directory; the Claude installation does not require Codex.
+
+Check the installation with `claude plugin list`, then open a Claude Code session and invoke `/intentforge:develop` or `/intentforge:review`. Reload plugins or start a fresh session if the skills are not visible.
+
+**Update:**
+
+```sh
+claude plugin marketplace update intentforge
+claude plugin update intentforge@intentforge
+```
+
+**Remove:**
+
+```sh
+claude plugin uninstall intentforge@intentforge
+claude plugin marketplace remove intentforge
+```
+
+These commands use the default user installation scope; use the corresponding scope if you chose a different one. Native marketplace instructions follow the [Claude Code marketplace documentation](https://code.claude.com/docs/en/plugins/create-marketplace) and [plugin management documentation](https://code.claude.com/docs/en/plugins/install).
+
+For a session-only local trial without persistent marketplace registration, start Claude Code with `claude --plugin-dir /absolute/path/to/intentforge/plugin`.
 
 ### Codex
 

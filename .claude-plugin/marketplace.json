@@ -1,0 +1,14 @@
+{
+  "name": "intentforge",
+  "description": "Intent Forge development and review skills.",
+  "owner": {
+    "name": "Nishad Nerurkar"
+  },
+  "plugins": [
+    {
+      "name": "intentforge",
+      "source": "./plugin",
+      "description": "Engineering lead and review skills for qualified software."
+    }
+  ]
+}

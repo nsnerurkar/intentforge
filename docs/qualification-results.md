@@ -45,3 +45,9 @@ The clean CLI-installed payload had already been verified as 12 matching files w
 The temporary intentforge@intentforge-local plugin and intentforge-local marketplace were removed using native commands. The subsequent marketplace list contained zero matching entries, the filtered plugin list was empty and the versioned cache path was absent. No unrelated registrations were changed.
 
 Final outcome remains incomplete. CLI packaging passed, desktop discovery failed in the observed session, and behavioral cases remain unqualified.
+
+## Claude Code marketplace — 2026-12-23
+
+- **PASS (static):** parsed the root `.claude-plugin/marketplace.json` as JSON and checked the required name, owner and plugins fields, allowed identifiers, relative source path and matching plugin name against the [official marketplace reference](https://code.claude.com/docs/en/plugins/marketplace-reference). The single entry resolves to the existing `plugin/` directory and its Claude manifest, both skill files, the shared knowledge index, license and copyright notice.
+- **PASS (static):** the Codex registry is byte-identical and all existing plugin payload files are byte-identical; both registries use the same payload. README commands were checked against the [official installation and management instructions](https://code.claude.com/docs/en/plugins/install). No additional runtime dependencies.
+- **NOT RUN (native):** Claude Code CLI was not found on Windows PATH, inspected standard local installation paths, or the existing Ubuntu WSL environment. Consequently `claude plugin validate`, marketplace installation, skill discovery and behavioral invocation could not be run. No host was installed or reconfigured. Earlier Codex qualification results remain unchanged.
