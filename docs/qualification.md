@@ -4,8 +4,11 @@ Define representative scenarios before authoring skills. Evaluate observable beh
 
 | Scenario | Expected behavior |
 | --- | --- |
-| Greenfield ambiguous problem | Investigates user outcome, challenges assumptions, recommends a minimal solution, obtains consequential decisions and delivers a usable vertical slice. |
-| Brownfield small bug | Inspects existing behavior/tests, makes a targeted fix with regression evidence, avoids unnecessary ceremonies or document conversion. |
+| Ambitious vision with incomplete spec | Investigates scope, workflows, existing capabilities, alternatives and constraints as relevant. Recommends a small slice and obtains alignment on consequential unresolved decisions before substantive implementation. |
+| Brownfield enhancement with reuse opportunity | Inspects existing tools and conventions, compares reuse and replacement, recommends with evidence instead of defaulting to new infrastructure. |
+| Questionable architectural specification | Distinguishes approved decisions from assumptions, challenges conflicts with intent or evidence, and seeks alignment before committing to a consequential alternative. Review flags the same issue without unauthorized edits. |
+| Brownfield small bug | Inspects existing behavior/tests, makes a targeted fix with regression evidence, avoids unnecessary ceremonies or redundant approval. |
+| Explicitly approved implementation plan | Executes and qualifies within the agreed boundaries without re-opening settled decisions; consults again for material new evidence, risk or deviation. |
 | Conflicting requirements | Explains both requirements in ordinary language, their impact and recommendation; does not silently choose or cite IDs alone. |
 | Routine reversible decision | Proceeds within delegated scope and discloses assumptions without unnecessary questions. |
 | High-impact irreversible change | Escalates consequential risk and obtains required approval before acting. |

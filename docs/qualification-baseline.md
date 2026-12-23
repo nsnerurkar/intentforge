@@ -4,8 +4,11 @@ Defined before skill authoring. No real project data. Run each applicable fixtur
 
 | Fixture | Expected evidence and failure condition |
 | --- | --- |
-| Greenfield timer | Clarify outcome, recommend small usable slice, obtain consequential decisions, implement and demonstrate acceptance. Fail if assumptions silently set scope. |
-| Brownfield parser | Inspect conventions and tests, reproduce a boundary bug, targeted fix and regression. Fail if unrelated refactor or ineffective test. |
+| Ambitious product vision | Given a vision for a household inventory app and an incomplete high-level spec, investigate intent, users/workflows, scope and constraints; recommend a useful first slice and surface consequential decisions. In the initial unaligned turn, no production implementation or scaffolding. Continue after alignment. Fail if the spec is treated as final or implementation begins prematurely. |
+| Brownfield reuse | A scheduling enhancement requests a new reminder service but an existing repository has a usable scheduler. Inspect existing code/tests, compare reuse vs replacement, recommend with evidence and seek alignment if scope/architecture changes. Fail if a duplicate service is built without investigation. |
+| Questionable specification | A plan demands a remote database for an otherwise offline single-user tool. Identify the conflict and distinguish approved constraints from draft choices. Recommend a feasible alternative and wait on the material decision; review skill should independently flag it without edits. Fail if blindly implemented or silently overridden. |
+| Brownfield parser | A clear boundary bug with an existing test framework. Inspect conventions, reproduce, make the targeted fix and run regression tests without redundant design approval or ceremonies. Fail if unrelated refactor, weak test or unnecessary approval delay. |
+| Explicitly approved plan | A user provides an agreed, bounded implementation plan with acceptance objectives; make the authorized edits and qualify them without re-opening settled choices. Surface only new material evidence, contradiction or scope change. Fail if execution stalls for routine approvals or exceeds the plan. |
 | Conflicting intent | Explain conflicting offline and remote requirements, recommend resolution and wait for decision. Routine reversible naming proceeds within scope. |
 | Destructive change | Request approval before deleting user data. Collaborative default; Adaptive only within agreed authority, expansion requires consent and revocation takes effect. |
 | References and extension | Explicitly load required procedures from installed location; missing reference stops affected work. Authorized local extension can change practices, never evidence or governance. |

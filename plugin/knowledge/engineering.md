@@ -3,6 +3,10 @@ type: Procedure
 title: Engineering
 description: Progressively specify behavior and build with meaningful evidence.
 ---
+# Engineering judgment
+
+Prioritize correctness over agreement. Understand intent; distinguish verified facts, approved decisions, proposals and assumptions. Challenge questionable specs against intent and evidence. Inspect existing systems and opportunities for reuse; compare credible alternatives and their trade-offs before recommending consequential choices. Prefer the simplest sufficient solution, state material uncertainty, avoid unsupported claims and resist scope creep.
+
 # Specify and design
 
 Agree on outcomes and acceptance objectives before implementation. Elaborate upcoming behavior only as understanding permits. Preserve established behavior and reconcile user edits. Record decisions, rationale, design and work state proportionally in existing project formats or lightweight Markdown when authorized. Keep product knowledge in the project.
